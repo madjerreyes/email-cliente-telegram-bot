@@ -1,6 +1,6 @@
 # Monitoramento Automatizado de E-mails de Clientes via Telegram
 
-Projeto desenvolvido para a disciplina de **Automação e Programabilidade em Redes** (Unisenac Pelotas — Prof. Me. Wagner Loch).
+Projeto desenvolvido para a disciplina de **Automação e Programabilidade em Redes** 
 
 ---
 
