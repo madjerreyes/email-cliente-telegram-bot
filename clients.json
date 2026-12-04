@@ -1,0 +1,44 @@
+{
+  "palavras_chave_assunto": [
+    "cotação",
+    "pedido",
+    "nota fiscal",
+    "nf-e",
+    "carga",
+    "pagamento",
+    "fatura",
+    "boleto",
+    "entrega",
+    "ordem de compra"
+  ],
+  "clientes": [
+    {
+      "nome": "Yara Brasil",
+      "identificadores": [
+        "@yara.com",
+        "@yarabrasil.com.br",
+        "yara brasil"
+      ],
+      "prioridade": "ALTA"
+    },
+    {
+      "nome": "Bunge Alimentos",
+      "identificadores": [
+        "@bunge.com",
+        "@bunge.com.br",
+        "bunge alimentos",
+        "bunge"
+      ],
+      "prioridade": "ALTA"
+    },
+    {
+      "nome": "Bianchini SA",
+      "identificadores": [
+        "@bianchini.com.br",
+        "@bianchinisa.com.br",
+        "bianchini"
+      ],
+      "prioridade": "ALTA"
+    }
+  ]
+}
